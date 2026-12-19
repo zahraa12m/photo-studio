@@ -1,8 +1,6 @@
-
-/* ===== Variables: colours and fonts used on every page ===== */
 :root {
   --dark: #1f2933;
-  --accent: #b45309;       /* amber, 5:1 contrast on white */
+  --accent: #b45309;
   --accent-dark: #92400e;
   --light: #f8f5f0;
   --white: #ffffff;
@@ -10,7 +8,6 @@
   --font: "Segoe UI", Arial, sans-serif;
 }
 
-/* ===== Reset and base ===== */
 *,
 *::before,
 *::after {
@@ -26,7 +23,6 @@ body {
   line-height: 1.6;
 }
 
-/* Flexible images: never wider than their container */
 img {
   max-width: 100%;
   height: auto;
@@ -46,7 +42,6 @@ p {
   margin-bottom: 1rem;
 }
 
-/* ===== Header and navigation ===== */
 .site-header {
   background: var(--dark);
   color: var(--white);
@@ -89,7 +84,7 @@ p {
 
 .main-nav ul {
   list-style: none;
-  display: none;            /* hidden on phones until the button is pressed */
+  display: none;
   flex-direction: column;
   gap: 0.25rem;
   margin-top: 0.5rem;
@@ -112,7 +107,6 @@ p {
   background: var(--accent-dark);
 }
 
-/* ===== Hero ===== */
 .hero {
   background: var(--light);
   padding: 2rem 1rem;
@@ -147,7 +141,6 @@ p {
   background: var(--dark);
 }
 
-/* ===== General sections ===== */
 .section {
   padding: 2rem 1rem;
   max-width: 75rem;
@@ -164,7 +157,6 @@ p {
   margin-bottom: 1rem;
 }
 
-/* ===== Cards (services) ===== */
 .cards {
   display: grid;
   gap: 1.25rem;
@@ -176,6 +168,27 @@ p {
   border: 1px solid #d6d3d1;
   border-radius: 0.75rem;
   overflow: hidden;
+}
+
+.card-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+.card-gallery img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.card-gallery img:hover {
+  border-radius: 50%;
+  border-color: var(--accent);
 }
 
 .card-body {
@@ -190,7 +203,6 @@ p {
   margin-bottom: 0;
 }
 
-/* ===== About page ===== */
 .about-layout {
   display: grid;
   gap: 1.5rem;
@@ -241,7 +253,6 @@ th {
   color: var(--white);
 }
 
-/* ===== Contact page ===== */
 .contact-layout {
   display: grid;
   gap: 2rem;
@@ -288,7 +299,6 @@ a:focus {
 .error-field {
   border-color: #b91c1c;
 }
-
 .success {
   background: #dcfce7;
   color: #14532d;
@@ -297,7 +307,6 @@ a:focus {
   font-weight: bold;
 }
 
-/* Hide the green box until a message is written into it */
 .success:empty {
   display: none;
 }
@@ -313,7 +322,6 @@ address {
   margin-bottom: 1rem;
 }
 
-/* ===== Footer ===== */
 .site-footer {
   background: var(--dark);
   color: var(--white);
@@ -325,10 +333,9 @@ address {
   color: #fcd9a8;
 }
 
-/* ===== Tablet and desktop (wider than 48em / 768px) ===== */
 @media (min-width: 48em) {
   .menu-button {
-    display: none;          /* no menu button on wide screens */
+    display: none;
   }
 
   .main-nav {
@@ -336,7 +343,7 @@ address {
   }
 
   .main-nav ul {
-    display: flex;          /* menu always visible in a row */
+    display: flex;
     flex-direction: row;
     margin-top: 0;
   }
